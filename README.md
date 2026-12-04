@@ -9,6 +9,12 @@
 ![Project Maintenance][maintenance-shield]
 [![BuyMeCoffee][buymecoffeebadge]][buymecoffee]
 
+> **Ltek copy of [dahlb/ha_carrier](https://github.com/dahlb/ha_carrier).** It is the same integration with one patch
+> (`custom_components/ha_carrier/climate_compat.py`) so it also runs on Home Assistant 2026.3 to 2026.10. Upstream
+> needs 2026.11 or later. Same domain (`ha_carrier`), so it replaces the original in place: remove dahlb's repository
+> in HACS first. This copy goes away once the patch is upstream. Report bugs that are not about the patch to
+> [dahlb/ha_carrier](https://github.com/dahlb/ha_carrier/issues).
+
 Cloud-based Home Assistant integration for **Carrier Infinity**, **Bryant Evolution**, and other thermostats that use the Carrier Infinity / Côr cloud account (the same account used by the Carrier mobile app).
 
 This integration talks to Carrier's cloud and requires internet access plus your Carrier account credentials.
@@ -109,11 +115,11 @@ The integration adds a Home Assistant device per Carrier system, with entities f
 
 ### HACS
 
-*This integration is included in the default HACS store*
+*This copy is not in the default HACS store; add it as a custom repository (the button below does that).*
 
 1. Make sure [HACS](https://hacs.xyz/) is installed in your Home Assistant
 
-1. [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=dahlb&repository=ha_carrier&category=integration) <br/>(**or** manually search for **Carrier Infinity Thermostat** in HACS)
+1. [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Ltek&repository=ha-carrier&category=integration) <br/>(**or** in HACS, add `https://github.com/Ltek/ha-carrier` as a custom repository of type **Integration**)
 
 1. Click **Download** in the bottom right
 
@@ -124,7 +130,7 @@ The integration adds a Home Assistant device per Carrier system, with entities f
 <details>
 <summary><h3>Manual Installation</h3></summary>
 
-1. Download the latest release from the [Releases page](https://github.com/dahlb/ha_carrier/releases).
+1. Download the latest release from the [repository](https://github.com/Ltek/ha-carrier) (Code → Download ZIP).
 2. Copy the `custom_components/ha_carrier` folder into your Home Assistant `config/custom_components/` directory. The final path should look like `config/custom_components/ha_carrier/__init__.py`.
 3. Restart Home Assistant.
 4. Continue with [Configuration](#configuration) below.
