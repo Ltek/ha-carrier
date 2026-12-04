@@ -130,7 +130,7 @@ The integration adds a Home Assistant device per Carrier system, with entities f
 <details>
 <summary><h3>Manual Installation</h3></summary>
 
-1. Download the latest release from the [repository](https://github.com/Ltek/ha-carrier) (Code → Download ZIP).
+1. Download the code from [Ltek/ha-carrier](https://github.com/Ltek/ha-carrier) (Code → Download ZIP).
 2. Copy the `custom_components/ha_carrier` folder into your Home Assistant `config/custom_components/` directory. The final path should look like `config/custom_components/ha_carrier/__init__.py`.
 3. Restart Home Assistant.
 4. Continue with [Configuration](#configuration) below.
